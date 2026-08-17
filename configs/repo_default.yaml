@@ -1,0 +1,48 @@
+run_id: repo_default_151507_seed42
+track: repo_default
+dataset: DLPFC
+sample: "151507"
+seed: 42
+preprocessing:
+  n_top_genes: 3000
+  min_cells: 3
+  normalization_target: 10000
+  log1p: false
+  scale_zero_center: false
+  scale_max_value: 10
+pathway:
+  method: ssgsea
+  implementation: gseapy
+  sample_norm_method: rank
+  threads: 10
+  min_size: 10
+  max_size: 500
+graphs:
+  spatial_radius: 300
+  signal_k: 15
+  signal_metric: cosine
+  symmetry: maximum
+  self_loop_before_normalization: true
+model:
+  hidden1: 128
+  hidden2: 64
+  dropout: 0.1
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  epochs: 500
+  zinb_weight: 1.0
+  structure_weight: 0.1
+  target: scaled_expression
+selection:
+  criterion: ari
+  reset_seed_each_epoch: true
+  ari_guided: true
+clustering:
+  method: kmeans
+  n_clusters_source: ground_truth_class_count
+  refinement_neighbors: 20
+  primary_is_refined: true
+notes: >-
+  Fixed author tutorial behavior. Ground-truth class count and per-epoch ARI
+  are used exactly as disclosed by the notebook; this is ARI-guided target
+  matching, not blind unsupervised performance.

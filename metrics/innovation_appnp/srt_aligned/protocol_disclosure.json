@@ -1,0 +1,8 @@
+{
+  "n_completed_runs": 22,
+  "contains_label_guided_oracle": true,
+  "contains_label_free_checkpoint_runs": true,
+  "historically_exposed_by_SRT_di": true,
+  "prospective_heldout_claim_allowed": false,
+  "reason": "The available target labels had already been inspected in SRT_di before this revalidation."
+}

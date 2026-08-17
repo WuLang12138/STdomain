@@ -1,0 +1,348 @@
+{
+  "controller_class": "AdaptivePropagationController",
+  "frozen": true,
+  "default": {
+    "K_spatial": 8,
+    "alpha_spatial": 0.05,
+    "K_signal": 8,
+    "alpha_signal": 0.05
+  },
+  "feature_names": [
+    "gene_detection_rate",
+    "zero_fraction",
+    "counts_cv",
+    "genes_per_cell_cv",
+    "HVG_fraction",
+    "pathway_gene_coverage",
+    "degree_cv_spatial",
+    "degree_cv_signal",
+    "isolated_fraction_spatial",
+    "isolated_fraction_signal",
+    "graph_density_spatial",
+    "graph_density_signal",
+    "neighbor_distance_cv",
+    "std_edge_weight_signal"
+  ],
+  "feature_center": [
+    0.0513760535568163,
+    0.9486239464431837,
+    0.4904659277749315,
+    0.3914715049587857,
+    0.0894507722583338,
+    0.0894507722583338,
+    0.11122362912032185,
+    0.6554170204185328,
+    0.0,
+    0.0,
+    0.00418195180842385,
+    0.0062939822734529,
+    0.0212167464891534,
+    0.01390946234968525
+  ],
+  "feature_scale": [
+    0.01331628973046178,
+    0.013316289730461678,
+    0.026318628642100862,
+    0.015585973959189703,
+    0.2734234038302054,
+    0.2734234038302054,
+    0.010551570369084062,
+    0.039440725857132146,
+    1.0,
+    1.0,
+    0.0006842852468741131,
+    0.00096760104788759,
+    0.024918088703598316,
+    0.003415398514574441
+  ],
+  "development_records": [
+    {
+      "dataset": "DLPFC",
+      "sample": "151507",
+      "standardized_features": [
+        -0.7021204583788128,
+        0.7021204583787999,
+        -1.0697816216028304,
+        -0.7490733837888737,
+        0.0,
+        0.0,
+        -0.3884976280962432,
+        -1.379614772588433,
+        0.0,
+        0.0,
+        -0.08676068287070902,
+        -0.47160279148262485,
+        -0.06741069042638637,
+        -0.6552629216740475
+      ],
+      "parameters": {
+        "K_spatial": 16,
+        "alpha_spatial": 0.05,
+        "K_signal": 16,
+        "alpha_signal": 0.05
+      },
+      "oracle_ARI_development_only": 0.5531768617361724
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151508",
+      "standardized_features": [
+        -1.1908041921026833,
+        1.1908041921026993,
+        0.059076690867336884,
+        0.7168849092936377,
+        0.0,
+        0.0,
+        -0.4889907921618339,
+        0.938526333990935,
+        0.0,
+        0.0,
+        -0.31015745770549197,
+        -0.6522209630119334,
+        0.14802426012169478,
+        -0.735376682817055
+      ],
+      "parameters": {
+        "K_spatial": 12,
+        "alpha_spatial": 0.05,
+        "K_signal": 12,
+        "alpha_signal": 0.05
+      },
+      "oracle_ARI_development_only": 0.535728503038345
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151509",
+      "standardized_features": [
+        -0.6468610605743776,
+        0.6468610605743904,
+        -0.05907669086733899,
+        0.25892407396031025,
+        0.0,
+        0.0,
+        -1.0796257605738,
+        0.2794791308263006,
+        0.0,
+        0.0,
+        -0.7826477199587719,
+        -1.0831240238604558,
+        -0.8071259396098427,
+        -0.48370499331030337
+      ],
+      "parameters": {
+        "K_spatial": 12,
+        "alpha_spatial": 0.2,
+        "K_signal": 12,
+        "alpha_signal": 0.2
+      },
+      "oracle_ARI_development_only": 0.4630222946208894
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151510",
+      "standardized_features": [
+        -0.7937519682468684,
+        0.7937519682468641,
+        -0.7667154111728224,
+        -0.6320966096595527,
+        0.0,
+        0.0,
+        -0.8891925493693696,
+        0.4104551849622554,
+        0.0,
+        0.0,
+        -0.5663337989944186,
+        -0.8685404274305134,
+        -0.7448597606659598,
+        0.5744123199978897
+      ],
+      "parameters": {
+        "K_spatial": 12,
+        "alpha_spatial": 0.1,
+        "K_signal": 12,
+        "alpha_signal": 0.1
+      },
+      "oracle_ARI_development_only": 0.5027146968067292
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151669",
+      "standardized_features": [
+        0.16505582741513256,
+        -0.16505582741512706,
+        0.582266107780368,
+        0.14143722527009361,
+        0.0,
+        0.0,
+        1.664778368943254,
+        0.2294384229065327,
+        0.0,
+        0.0,
+        0.7951843285710248,
+        0.5509040265620165,
+        0.6041217582872307,
+        -0.1831092166655913
+      ],
+      "parameters": {
+        "K_spatial": 4,
+        "alpha_spatial": 0.1,
+        "K_signal": 4,
+        "alpha_signal": 0.1
+      },
+      "oracle_ARI_development_only": 0.3393536759875884
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151670",
+      "standardized_features": [
+        -0.10570352065102498,
+        0.10570352065102319,
+        0.9511646327258871,
+        1.0477748499192623,
+        0.0,
+        0.0,
+        0.8599907267913566,
+        -0.23510973496478285,
+        0.0,
+        0.0,
+        1.1374484065294181,
+        0.8087437401083832,
+        0.26850108687617147,
+        0.693718597279143
+      ],
+      "parameters": {
+        "K_spatial": 12,
+        "alpha_spatial": 0.1,
+        "K_signal": 12,
+        "alpha_signal": 0.1
+      },
+      "oracle_ARI_development_only": 0.3378141382220645
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151671",
+      "standardized_features": [
+        0.3055350517802389,
+        -0.3055350517802443,
+        0.3704091600949416,
+        0.23388101767534525,
+        0.0,
+        0.0,
+        0.179001295022686,
+        -0.22943842290653554,
+        0.0,
+        0.0,
+        0.08676068287070902,
+        -0.12755305018472668,
+        0.06741069042638637,
+        0.1831092166655913
+      ],
+      "parameters": {
+        "K_spatial": 8,
+        "alpha_spatial": 0.2,
+        "K_signal": 8,
+        "alpha_signal": 0.2
+      },
+      "oracle_ARI_development_only": 0.5975878433391834
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151672",
+      "standardized_features": [
+        0.10570352065102498,
+        -0.10570352065102319,
+        -0.06273703614451705,
+        -0.1414372252700972,
+        0.0,
+        0.0,
+        0.14614901391668464,
+        1.0693537369422852,
+        0.0,
+        0.0,
+        0.4086114233535257,
+        0.12755305018472668,
+        -0.7797432457612784,
+        -2.4709506345674237
+      ],
+      "parameters": {
+        "K_spatial": 8,
+        "alpha_spatial": 0.05,
+        "K_signal": 8,
+        "alpha_signal": 0.05
+      },
+      "oracle_ARI_development_only": 0.5477299682151292
+    },
+    {
+      "dataset": "human_breast_cancer",
+      "sample": "human_breast_cancer",
+      "standardized_features": [
+        7.676771448640149,
+        -7.676771448640207,
+        5.437172241748465,
+        -1.315458254431212,
+        -0.02737804635181243,
+        -0.02737804635181243,
+        -0.14614901391668597,
+        -1.0703734932307003,
+        0.0,
+        0.0,
+        -3.8755204379129737,
+        0.696760555941257,
+        -0.8216569170812295,
+        10.829298112955835
+      ],
+      "parameters": {
+        "K_spatial": 16,
+        "alpha_spatial": 0.1,
+        "K_signal": 16,
+        "alpha_signal": 0.1
+      },
+      "oracle_ARI_development_only": 0.6512460210658817
+    },
+    {
+      "dataset": "STARmap",
+      "sample": "STARmap",
+      "standardized_features": [
+        13.511647811634111,
+        -13.51164781163422,
+        -2.2258763758472297,
+        -2.0898324378944797,
+        3.3301802807893974,
+        3.3301802807893974,
+        15.579752699004795,
+        -3.979753593950637,
+        0.0,
+        0.0,
+        29.215264344582266,
+        14.452604640380688,
+        11.54972224761742,
+        16.13997734516543
+      ],
+      "parameters": {
+        "K_spatial": 8,
+        "alpha_spatial": 0.2,
+        "K_signal": 8,
+        "alpha_signal": 0.2
+      },
+      "oracle_ARI_development_only": 0.620715776974956
+    }
+  ],
+  "status": "FROZEN_BEFORE_HELDOUT",
+  "frozen_utc": "2026-08-13T06:04:10.740331+00:00",
+  "selection_rule": "1-nearest neighbor in robust-standardized label-free quality feature space",
+  "development_split": [
+    "DLPFC donor_1",
+    "DLPFC donor_2",
+    "human_breast_cancer",
+    "STARmap"
+  ],
+  "held_out_split": [
+    "DLPFC donor_3",
+    "osmFISH"
+  ],
+  "profile_sha256": "2cab12c8b28920773799cf083b2a4b89574c833e9fd39762822ec8f1b47d864e",
+  "oracle_selection_sha256": "ba8078319e5d639c94bb68c98e5a6e65a053c32b9dd6d95b2462b8f3639ec604",
+  "platform_name_used_as_feature": false,
+  "target_labels_used_at_selection": false,
+  "controller_state_sha256": "69c10f42a3da9fd77954f599320457258a756357fd1e6aa8517b294d1e3b5db6"
+}

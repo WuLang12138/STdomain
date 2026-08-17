@@ -1,0 +1,1303 @@
+{
+  "lock_name": "LOCKED_GCN_BASELINE",
+  "baseline_git_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+  "innovation_branch": "innovation/adaptive-appnp",
+  "selection_priority": [
+    "paper_target",
+    "paper_description",
+    "repo_default"
+  ],
+  "qc_source": "reports/quality_control_report.md (55/55 PASS)",
+  "entries": [
+    {
+      "dataset": "DLPFC",
+      "sample": "151507",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "paper_target",
+      "source_encoder_track": "repo_default",
+      "baseline_config": {
+        "target_config": "runs/paper_target/151507/paper_target_151507_bounded_search/config.json",
+        "source_encoder_config": "runs/repo_default/151507/repo_default_151507_seed42/config.json",
+        "selected_trial": {
+          "trial_id": "paper_target_151507_bounded_search_123",
+          "embedding_source": "repo_default",
+          "clustering": "kmeans",
+          "parameters": "{\"n_clusters\": 7, \"refinement_neighbors\": 20, \"seed\": 2020}",
+          "ARI": 0.6845314157723702,
+          "NMI": 0.738526925915316,
+          "F1_macro_hungarian": 0.8025654428329068,
+          "SC": 0.41727009415626526,
+          "DB": 0.8147843114139105,
+          "n_clusters": 7,
+          "isolated_domain_ratio": 0.0
+        }
+      },
+      "baseline_seed": 42,
+      "baseline_ARI": 0.6845314157723702,
+      "baseline_NMI": 0.738526925915316,
+      "baseline_F1": 0.8025654428329068,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true,
+        "signal_weighted": true
+      },
+      "pathway_config": {
+        "method": "ssgsea",
+        "implementation": "gseapy",
+        "sample_norm_method": "rank",
+        "threads": 10,
+        "min_size": 10,
+        "max_size": 500
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression"
+      },
+      "clustering_config": {
+        "n_clusters": 7,
+        "refinement_neighbors": 20,
+        "seed": 2020
+      },
+      "source_run_directory": "runs/paper_target/151507/paper_target_151507_bounded_search",
+      "source_encoder_run_directory": "runs/repo_default/151507/repo_default_151507_seed42",
+      "source_metric_file": "runs/paper_target/151507/paper_target_151507_bounded_search/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "9cc66965b4fe217a4892d9f4bc3bb93d19320b57d2a82641d6b141035e286954",
+      "source_run_tree_sha256": "8ecf8ed29e3e9cb5679423afc18d882b1a022b824c7d066c1d00d45c487ce077",
+      "verification": {
+        "prediction_file": "predictions/paper_target/151507_predictions.tsv",
+        "prediction_sha256": "ba6c41e01aa024fa518ddfc7ce3d8277c1549869e07221e5e8f4d2c951da42bb",
+        "n_evaluation_cells": 4221,
+        "recalculated": {
+          "ARI": 0.6845314157723702,
+          "NMI": 0.738526925915316,
+          "F1_macro_hungarian": 0.8025654428329068
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "ARI-guided post-hoc target matching; not blind performance",
+      "checksum": "f9cb4d90f1757ed244547d200a9366b9443837b5f12bd8461caa3c5fe77e7357"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151508",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151508/repo_default_DLPFC_151508_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5766690306200443,
+      "baseline_NMI": 0.6490781181886424,
+      "baseline_F1": 0.696048354717041,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151508/repo_default_DLPFC_151508_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151508/repo_default_DLPFC_151508_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "d12d7348f472a5f5f9e1af597654615ac8fcf57a6386685bf09976cdce347c45",
+      "source_run_tree_sha256": "bd05cc9508b7bc1773a0e5fe91f934a59e8b3015d80b8baccfd94baee9f2aa91",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151508/repo_default_DLPFC_151508_seed42/predictions.tsv",
+        "prediction_sha256": "5d97bb055e9011d8c1625a3353ccc8c3c174dfab4a09ae52fb0683f06a6e48a1",
+        "n_evaluation_cells": 4381,
+        "recalculated": {
+          "ARI": 0.5766690306200443,
+          "NMI": 0.6490781181886424,
+          "F1_macro_hungarian": 0.696048354717041
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "96fa7c9e2ea4686c1e546257fbb9e9c5a19433c862d9823826547ce23394b922"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151509",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151509/repo_default_DLPFC_151509_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5800314623586555,
+      "baseline_NMI": 0.6714386936274546,
+      "baseline_F1": 0.5665364831746891,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151509/repo_default_DLPFC_151509_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151509/repo_default_DLPFC_151509_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "cda9bf1577dbb249232762402c7dec9540e420fa9d3ba5f4fbbc299b68ba51a6",
+      "source_run_tree_sha256": "bac8ec29f032783942b559d0fa3e1a14a2e05e090f44d7e027efb73dea1384f8",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151509/repo_default_DLPFC_151509_seed42/predictions.tsv",
+        "prediction_sha256": "bdfb6f55e786e8ca6327c79aee1d0ce36f7d2ea7970a72760bff3b695557c9d4",
+        "n_evaluation_cells": 4788,
+        "recalculated": {
+          "ARI": 0.5800314623586555,
+          "NMI": 0.6714386936274546,
+          "F1_macro_hungarian": 0.5665364831746891
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "ff0bfa4095b6fde339648505114830103dd65f18b5d869a5f8817aa0fd8ad91a"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151510",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151510/repo_default_DLPFC_151510_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5825250456119077,
+      "baseline_NMI": 0.6959075408464462,
+      "baseline_F1": 0.6578833797758842,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151510/repo_default_DLPFC_151510_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151510/repo_default_DLPFC_151510_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "9f1a6c9dc7340f57fa08f64477614ad4d4047f0dd8b0fd8624b2283aa6f6fc83",
+      "source_run_tree_sha256": "da272294d010d1b558b9086192d6436acc665eefd2b866cc9035838a4da88269",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151510/repo_default_DLPFC_151510_seed42/predictions.tsv",
+        "prediction_sha256": "2e5bcf9139f15b05a4355aa7a66ccc9041cc3025553d4cf447a443a6c9c7e0a6",
+        "n_evaluation_cells": 4595,
+        "recalculated": {
+          "ARI": 0.5825250456119077,
+          "NMI": 0.6959075408464462,
+          "F1_macro_hungarian": 0.6578833797758842
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "d2c8a0809d5218c9a06dcabdf1eb1f04363c1c04c755beeba437504b4042c15c"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151669",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151669/repo_default_DLPFC_151669_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5384278086528278,
+      "baseline_NMI": 0.6125735523289949,
+      "baseline_F1": 0.5887815594202277,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 5,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151669/repo_default_DLPFC_151669_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151669/repo_default_DLPFC_151669_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "be2caa86b3f4030cef2e6930c46d0af0e80c609cb882bc1582c25ffb34288d88",
+      "source_run_tree_sha256": "af9e6332aac373dcbece0065d53dfa6e2d7fc3352b0e7107b928baf4d7a65a48",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151669/repo_default_DLPFC_151669_seed42/predictions.tsv",
+        "prediction_sha256": "47edcf89630e8929318d435e4f531e70ea7aaeb7c92b874e31e9764f4f09f1c7",
+        "n_evaluation_cells": 3636,
+        "recalculated": {
+          "ARI": 0.5384278086528278,
+          "NMI": 0.6125735523289949,
+          "F1_macro_hungarian": 0.5887815594202277
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "ec9d5990f4ed8fc068c516dd88d7aea297e85e389d4b52fd52b5141dc3ccbdef"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151670",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151670/repo_default_DLPFC_151670_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5144158528177095,
+      "baseline_NMI": 0.6468037854054515,
+      "baseline_F1": 0.6458743660006802,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 5,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151670/repo_default_DLPFC_151670_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151670/repo_default_DLPFC_151670_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "6619ac7d5df53faf8fd446f2803fe38510e883423630b8126d5ac8fefb9c6d1e",
+      "source_run_tree_sha256": "78f74c8d57f509fb193c0bdc52e05fce3a60665b5bdb24372978ac4fbaf216ff",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151670/repo_default_DLPFC_151670_seed42/predictions.tsv",
+        "prediction_sha256": "15a78d872ae44eca5d37500a53ef171d8770e6b21595dce084996cfb1c2689a6",
+        "n_evaluation_cells": 3484,
+        "recalculated": {
+          "ARI": 0.5144158528177095,
+          "NMI": 0.6468037854054515,
+          "F1_macro_hungarian": 0.6458743660006802
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "070b00454fb1fc8995761e77f803b708db8355f6f6074ee444f07ad25bf6439e"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151671",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151671/repo_default_DLPFC_151671_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.7778611395097538,
+      "baseline_NMI": 0.7254084635369036,
+      "baseline_F1": 0.6032041133875271,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 5,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151671/repo_default_DLPFC_151671_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151671/repo_default_DLPFC_151671_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "d5be5089a1dc686c7d17350c6fa00004ad743e1ca756fececf45890737dcbabd",
+      "source_run_tree_sha256": "e085aa60127ad147ec4ed5101d34471d48ccf0d4b62ac50c701c2d53e08f1fe8",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151671/repo_default_DLPFC_151671_seed42/predictions.tsv",
+        "prediction_sha256": "f9c0cd6b88dd0b25fd91464f4c6a83e0a95cf412f03981478ea66a5ab55c9934",
+        "n_evaluation_cells": 4093,
+        "recalculated": {
+          "ARI": 0.7778611395097538,
+          "NMI": 0.7254084635369036,
+          "F1_macro_hungarian": 0.6032041133875271
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "ca6cb9351002a3fadc777d08282ded79af0c2c7a7587fb1c7cbf92759e496388"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151672",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151672/repo_default_DLPFC_151672_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.7618343955435839,
+      "baseline_NMI": 0.742237677521139,
+      "baseline_F1": 0.6704161534087705,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 5,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151672/repo_default_DLPFC_151672_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151672/repo_default_DLPFC_151672_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "5a94206558a5d6d87050a05303e5e417f67bc964f50c1901e2463bf4423e0095",
+      "source_run_tree_sha256": "33df6f09fe4ce796d7d313a9650ab73c13959244c84de967fda63299df7f1bc6",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151672/repo_default_DLPFC_151672_seed42/predictions.tsv",
+        "prediction_sha256": "ecdaf5fc9d8a6267927efeb7b82bf5d205f22b6ddd7d76e7e8222e99bbc741d3",
+        "n_evaluation_cells": 3888,
+        "recalculated": {
+          "ARI": 0.7618343955435839,
+          "NMI": 0.742237677521139,
+          "F1_macro_hungarian": 0.6704161534087705
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "48affdee43a3616586d54de246e256ee8a473085267173be6edeca24fa84cc6a"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151673",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151673/repo_default_DLPFC_151673_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5699966389912642,
+      "baseline_NMI": 0.7066327790053493,
+      "baseline_F1": 0.7141448280000932,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151673/repo_default_DLPFC_151673_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151673/repo_default_DLPFC_151673_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "728131516dc90cb36e43e3896a1fad94439a0811b1891fa29d7e9b32c3f726c8",
+      "source_run_tree_sha256": "c0f4d09797beffb70da4cc29f1ee4e5f201847d9cccefb7155b757d322b634f7",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151673/repo_default_DLPFC_151673_seed42/predictions.tsv",
+        "prediction_sha256": "5030ce893586157f7215af8300fdd47caf464b8efe76d192497f9c538a79dccc",
+        "n_evaluation_cells": 3611,
+        "recalculated": {
+          "ARI": 0.5699966389912642,
+          "NMI": 0.7066327790053493,
+          "F1_macro_hungarian": 0.7141448280000932
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "73787004c5298cc8f6bdd150992764edb7fad99d8988a41eb550de48286273c9"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151674",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151674/repo_default_DLPFC_151674_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5807408427883383,
+      "baseline_NMI": 0.6858314762627381,
+      "baseline_F1": 0.7334163880143266,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151674/repo_default_DLPFC_151674_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151674/repo_default_DLPFC_151674_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "1d6f84142c207365d42a06cb0ce9fa88fff6113052b1b1db8ef35cddda02e01f",
+      "source_run_tree_sha256": "6144d6bc5d5f7e0d0da9254b0c9999eeb530ec58f85273bfb84f146835ff437e",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151674/repo_default_DLPFC_151674_seed42/predictions.tsv",
+        "prediction_sha256": "3f04cd3de281f8aaf538ec7b5b4b0df8b7be3e5337592d41da7056ea4dea13be",
+        "n_evaluation_cells": 3635,
+        "recalculated": {
+          "ARI": 0.5807408427883383,
+          "NMI": 0.6858314762627381,
+          "F1_macro_hungarian": 0.7334163880143266
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "8b50183804e3862e3ec103a310da2b041696263c3354f44fa5ccdbde096475e5"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151675",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151675/repo_default_DLPFC_151675_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.6251117606150653,
+      "baseline_NMI": 0.713873646947122,
+      "baseline_F1": 0.7663755079166391,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151675/repo_default_DLPFC_151675_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151675/repo_default_DLPFC_151675_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "b04595803b773eb7d3394ab7e726b49bee39efbcbf2614c1f1f643a859d9d418",
+      "source_run_tree_sha256": "f15476efb44c3d9cd3b618976c83fd48285cccdcbeda906a5e1f887810ba2475",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151675/repo_default_DLPFC_151675_seed42/predictions.tsv",
+        "prediction_sha256": "5b3f5561592306c223d11a69cdedc8ec99ad5438a9555ce87c12a9204f718af4",
+        "n_evaluation_cells": 3566,
+        "recalculated": {
+          "ARI": 0.6251117606150653,
+          "NMI": 0.713873646947122,
+          "F1_macro_hungarian": 0.7663755079166391
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "a0183ab7587c79426245e807d44ef7b415a4a6ddc1d011f82c9eb9ee06429b0b"
+    },
+    {
+      "dataset": "DLPFC",
+      "sample": "151676",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "dorsolateral_prefrontal_cortex",
+      "baseline_track": "repo_default",
+      "source_encoder_track": "repo_default",
+      "baseline_config": "runs/repo_default/DLPFC_all/151676/repo_default_DLPFC_151676_seed42/config.json",
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5705042360118776,
+      "baseline_NMI": 0.6508045494586416,
+      "baseline_F1": 0.6777834844572167,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "min_size": 10
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 42,
+        "refinement_neighbors": 20
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "epochs": 500,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "target": "scaled_expression",
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "source_run_directory": "runs/repo_default/DLPFC_all/151676/repo_default_DLPFC_151676_seed42",
+      "source_metric_file": "runs/repo_default/DLPFC_all/151676/repo_default_DLPFC_151676_seed42/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "a00600f71e4f822e62c4f61ddbccf9fdf85ff18a79934c93f2eb550a942fc10c",
+      "source_run_tree_sha256": "8dfe808f98a4f6536ac6bf2d11b458bcac7754c42f800c05d108ef1bd5529f88",
+      "verification": {
+        "prediction_file": "runs/repo_default/DLPFC_all/151676/repo_default_DLPFC_151676_seed42/predictions.tsv",
+        "prediction_sha256": "bc2de18ca59a52dc2c7f1cc8435e317ae1d889057a21b576a0b9483af2484bcd",
+        "n_evaluation_cells": 3431,
+        "recalculated": {
+          "ARI": 0.5705042360118776,
+          "NMI": 0.6508045494586416,
+          "F1_macro_hungarian": 0.6777834844572167
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "known-K and epoch-wise ARI selection, fully disclosed",
+      "checksum": "f83f7eaae335e04622cb5f4a40cc54c2b7046cdc43890a2dc9d525c575991108"
+    },
+    {
+      "dataset": "human_breast_cancer",
+      "sample": "human_breast_cancer",
+      "platform": "10x_Visium",
+      "organism": "human",
+      "tissue": "breast_cancer",
+      "baseline_track": "paper_target",
+      "source_encoder_track": "repo_default",
+      "baseline_config": {
+        "target_config": null,
+        "source_encoder_config": "runs/repo_default/human_breast_cancer/repo_default_human_breast_cancer_seed42/config.json",
+        "selected_trial": {
+          "trial_id": "paper_target_human_breast_cancer_bounded_014",
+          "source": "repo_default",
+          "kmeans_seed": 2020,
+          "refinement": 20,
+          "ARI": 0.6764885280121491,
+          "NMI": 0.6967191027345843,
+          "F1_macro_hungarian": 0.5347745803821187,
+          "accuracy_hungarian": 0.6793048973143759,
+          "SC": 0.220392644405365,
+          "DB": 1.8344320902782236,
+          "n_clusters": 20,
+          "isolated_domain_nodes": 21,
+          "isolated_domain_ratio": 0.005529225908372828,
+          "mapping": {
+            "0": "IDC_4",
+            "1": "Tumor_edge_6",
+            "10": "Healthy_1",
+            "11": "IDC_1",
+            "12": "IDC_2",
+            "13": "Tumor_edge_2",
+            "14": "Tumor_edge_3",
+            "15": "Tumor_edge_5",
+            "16": "IDC_6",
+            "17": "DCIS/LCIS_4",
+            "18": "Healthy_2",
+            "19": "DCIS/LCIS_5",
+            "2": "IDC_5",
+            "3": "Tumor_edge_4",
+            "4": "DCIS/LCIS_3",
+            "5": "DCIS/LCIS_2",
+            "6": "DCIS/LCIS_1",
+            "7": "Tumor_edge_1",
+            "8": "IDC_3",
+            "9": "IDC_7"
+          }
+        }
+      },
+      "baseline_seed": 42,
+      "baseline_ARI": 0.6764885280121491,
+      "baseline_NMI": 0.6967191027345843,
+      "baseline_F1": 0.5347745803821187,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 300.0,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "pathway_count": 219,
+        "min_size": 10
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "epochs": 500,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 20,
+        "seed": 2020,
+        "refinement_neighbors": 20
+      },
+      "source_run_directory": "runs/paper_target/human_breast_cancer/paper_target_human_breast_cancer_bounded",
+      "source_encoder_run_directory": "runs/repo_default/human_breast_cancer/repo_default_human_breast_cancer_seed42",
+      "source_metric_file": "runs/paper_target/human_breast_cancer/paper_target_human_breast_cancer_bounded/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "77563bf5fdd1ee13da2a0daca7c73d5c1e4deb51fe8060607cf5772c70b01477",
+      "source_run_tree_sha256": "41a2b3d1b0581d72e691ff9760ad470793729c94f253820b81edcf403dac4b85",
+      "verification": {
+        "prediction_file": "runs/paper_target/human_breast_cancer/paper_target_human_breast_cancer_bounded/predictions.tsv",
+        "prediction_sha256": "83889ffbe937083d6c97dc05d6e1744193fda48c70ea6537104e31fe6735dd13",
+        "n_evaluation_cells": 3798,
+        "recalculated": {
+          "ARI": 0.6764885280121491,
+          "NMI": 0.6967191027345843,
+          "F1_macro_hungarian": 0.5347745803821187
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "ARI-guided post-hoc target matching; not blind performance",
+      "checksum": "b9696105736b90735e493457acd4573030309cb4fb294b210cee3456233f9a27"
+    },
+    {
+      "dataset": "STARmap",
+      "sample": "STARmap",
+      "platform": "STARmap",
+      "organism": "mouse",
+      "tissue": "mouse_visual_cortex",
+      "baseline_track": "paper_target",
+      "source_encoder_track": "paper_description",
+      "baseline_config": {
+        "target_config": null,
+        "source_encoder_config": "runs/paper_description/STARmap/paper_description_STARmap_seed42/config.json",
+        "selected_trial": {
+          "trial_id": "paper_target_STARmap_bounded_027",
+          "source": "paper_description",
+          "kmeans_seed": 2020,
+          "refinement": 10,
+          "ARI": 0.5965382853551853,
+          "NMI": 0.6997441571366398,
+          "F1_macro_hungarian": 0.7232969989889664,
+          "accuracy_hungarian": 0.748135874067937,
+          "SC": 0.4590628445148468,
+          "DB": 0.8370903346611177,
+          "n_clusters": 7,
+          "isolated_domain_nodes": 0,
+          "isolated_domain_ratio": 0.0,
+          "mapping": {
+            "0": "CC",
+            "1": "L6",
+            "2": "L2/3",
+            "3": "L4",
+            "4": "L1",
+            "5": "L5",
+            "6": "HPC"
+          }
+        }
+      },
+      "baseline_seed": 42,
+      "baseline_ARI": 0.5965382853551853,
+      "baseline_NMI": 0.6997441571366398,
+      "baseline_F1": 0.7232969989889664,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": true,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 814.0126639671959,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "R_GSVA_Poisson",
+        "pathway_count": 75,
+        "min_size": 10
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "epochs": 500,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "seed": 42,
+        "selection": "loss",
+        "reset_seed_each_epoch": false
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 7,
+        "seed": 2020,
+        "refinement_neighbors": 10
+      },
+      "source_run_directory": "runs/paper_target/STARmap/paper_target_STARmap_bounded",
+      "source_encoder_run_directory": "runs/paper_description/STARmap/paper_description_STARmap_seed42",
+      "source_metric_file": "runs/paper_target/STARmap/paper_target_STARmap_bounded/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "e283610a99d1e57f5fc624327b14c9778cd50a22358b4778244f8e5441a5df80",
+      "source_run_tree_sha256": "a231cf6351da7cf3b4a36efad3034e2f911321ec2b88c6a1bfc5e0ad7d7170df",
+      "verification": {
+        "prediction_file": "runs/paper_target/STARmap/paper_target_STARmap_bounded/predictions.tsv",
+        "prediction_sha256": "7b0adca349790bb45405c70f23cd340f850504d30badc48bcbc8f0c0d578f3ca",
+        "n_evaluation_cells": 1207,
+        "recalculated": {
+          "ARI": 0.5965382853551853,
+          "NMI": 0.6997441571366398,
+          "F1_macro_hungarian": 0.7232969989889664
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "ARI-guided post-hoc target matching; not blind performance",
+      "checksum": "e8d2eb4fe9be41706cec60c168d8b299c8f901c2999c1d67983b3d6b73e3ac1c"
+    },
+    {
+      "dataset": "osmFISH",
+      "sample": "osmFISH",
+      "platform": "osmFISH",
+      "organism": "mouse",
+      "tissue": "mouse_somatosensory_cortex",
+      "baseline_track": "paper_target",
+      "source_encoder_track": "repo_default",
+      "baseline_config": {
+        "target_config": null,
+        "source_encoder_config": "runs/repo_default/osmFISH/repo_default_osmFISH_seed42/config.json",
+        "selected_trial": {
+          "trial_id": "paper_target_osmFISH_bounded_004",
+          "source": "repo_default",
+          "kmeans_seed": 0,
+          "refinement": 20,
+          "ARI": 0.6807398170458171,
+          "NMI": 0.7784967660609331,
+          "F1_macro_hungarian": 0.6838005853087771,
+          "accuracy_hungarian": 0.7480884480264517,
+          "SC": 0.21454517543315887,
+          "DB": 1.601297474906855,
+          "n_clusters": 11,
+          "isolated_domain_nodes": 3,
+          "isolated_domain_ratio": 0.0006199628022318661,
+          "mapping": {
+            "0": "Layer 2-3 medial",
+            "1": "Internal Capsule Caudoputamen",
+            "10": "White matter",
+            "2": "Layer 4",
+            "3": "Layer 2-3 lateral",
+            "4": "Hippocampus",
+            "5": "Layer 6",
+            "6": "Pia Layer 1",
+            "7": "Ventricle",
+            "8": "Layer 5",
+            "9": "Layer 3-4"
+          }
+        }
+      },
+      "baseline_seed": 42,
+      "baseline_ARI": 0.6807398170458171,
+      "baseline_NMI": 0.7784967660609331,
+      "baseline_F1": 0.6838005853087771,
+      "preprocessing_config": {
+        "n_top_genes": 3000,
+        "min_cells": 3,
+        "normalization_target": 10000,
+        "log1p": false,
+        "scale_zero_center": false,
+        "scale_max_value": 10
+      },
+      "graph_config": {
+        "spatial_radius": 1107.6437558820544,
+        "signal_k": 15,
+        "signal_metric": "cosine",
+        "signal_weighted": true,
+        "symmetry": "maximum",
+        "self_loop_before_normalization": true
+      },
+      "pathway_config": {
+        "method": "gseapy_ssgsea",
+        "pathway_count": 23,
+        "min_size": 2
+      },
+      "model_config": {
+        "hidden1": 128,
+        "hidden2": 64,
+        "dropout": 0.1,
+        "epochs": 500,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0005,
+        "zinb_weight": 1.0,
+        "structure_weight": 0.1,
+        "seed": 42,
+        "selection": "ari",
+        "reset_seed_each_epoch": true
+      },
+      "clustering_config": {
+        "method": "kmeans",
+        "n_clusters": 11,
+        "seed": 0,
+        "refinement_neighbors": 20
+      },
+      "source_run_directory": "runs/paper_target/osmFISH/paper_target_osmFISH_bounded",
+      "source_encoder_run_directory": "runs/repo_default/osmFISH/repo_default_osmFISH_seed42",
+      "source_metric_file": "runs/paper_target/osmFISH/paper_target_osmFISH_bounded/metrics.json",
+      "source_commit": "f249c57504bed9d2b0155792c9982886fee1cb41",
+      "source_metric_sha256": "660ef36ad3af2fe011ed692881e9087dd593a52be6795d96bf1d6f10a524a732",
+      "source_run_tree_sha256": "56760f638fc884bcf70ca176942eda5e745d89a6ec27fb1ed0bf698eca59f14c",
+      "verification": {
+        "prediction_file": "runs/paper_target/osmFISH/paper_target_osmFISH_bounded/predictions.tsv",
+        "prediction_sha256": "d5a8e7fc16a33648e0a148efc60fe1a6c583a66bb6eeb6f162e4fc9034b0cd7c",
+        "n_evaluation_cells": 4839,
+        "recalculated": {
+          "ARI": 0.6807398170458171,
+          "NMI": 0.7784967660609331,
+          "F1_macro_hungarian": 0.6838005853087771
+        },
+        "reported_minus_recalculated": {
+          "ARI": -0.0,
+          "NMI": -0.0,
+          "F1_macro_hungarian": -0.0
+        },
+        "passed": true
+      },
+      "validation_status": "QC_PASS",
+      "label_use_disclosure": "ARI-guided post-hoc target matching; not blind performance",
+      "checksum": "973d26098f3078a2f508acf4bc6911d07a972fe1214d0979e1af1bb4354622ec"
+    }
+  ],
+  "all_independent_metric_checks_passed": true,
+  "lock_checksum": "c0f51b18543b99a7e7dc380d49cd4754a47abf76166df884c1fa97150385d06b"
+}

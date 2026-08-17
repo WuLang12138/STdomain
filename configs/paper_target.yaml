@@ -1,0 +1,38 @@
+run_id: paper_target_151507_bounded_search
+track: paper_target
+dataset: DLPFC
+sample: "151507"
+seed: 42
+spatial_radius: 300
+embedding_sources:
+  - paper_description
+  - repo_default
+kmeans_seeds:
+  - 0
+  - 42
+  - 2020
+leiden_n_neighbors: 15
+leiden_resolutions:
+  - 0.1
+  - 0.2
+  - 0.3
+  - 0.4
+  - 0.5
+  - 0.6
+  - 0.8
+  - 1.0
+  - 1.2
+  - 1.5
+  - 2.0
+refinement_neighbors:
+  - 0
+  - 5
+  - 10
+  - 15
+  - 20
+  - 25
+  - 30
+notes: >-
+  Bounded clustering-side search only after both fixed tracks. Every trial is
+  retained. ARI ranks candidates post hoc, so the selected result is explicitly
+  ARI-guided target matching and not a blind estimate.

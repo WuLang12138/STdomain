@@ -1,0 +1,25 @@
+track: repo_default
+dataset: DLPFC
+samples:
+  - "151507"
+  - "151508"
+  - "151509"
+  - "151510"
+  - "151669"
+  - "151670"
+  - "151671"
+  - "151672"
+  - "151673"
+  - "151674"
+  - "151675"
+  - "151676"
+seed: 42
+spatial_radius: 300
+signal_k: 15
+refinement_neighbors: 20
+epochs: 500
+notes: >-
+  Fixed repository-default configuration transferred without per-slice ARI
+  tuning. The number of KMeans clusters equals each slice annotation class
+  count, and epoch-wise ARI selection is disclosed as ARI-guided. Slice 151507
+  reuses its independently validated primary run.

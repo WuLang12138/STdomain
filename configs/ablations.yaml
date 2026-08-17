@@ -1,0 +1,20 @@
+dataset: DLPFC
+sample: "151507"
+base_track: repo_default
+seed: 42
+epochs: 500
+variants:
+  - name: w_o_signal
+    graph_change: duplicate_spatial_view
+  - name: w_o_spatial
+    graph_change: duplicate_signal_view
+  - name: w_o_GD
+    structure_weight: 0.0
+  - name: w_o_OD
+    zinb_weight: 0.0
+  - name: w_o_AT
+    model_variant: no_attention
+notes: >-
+  One module is removed at a time; all remaining repository-default settings,
+  evaluation spots, seed, 500 epochs, ARI-guided checkpointing, KMeans and
+  20-neighbor refinement are held fixed.

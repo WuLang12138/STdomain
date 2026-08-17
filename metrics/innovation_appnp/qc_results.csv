@@ -1,0 +1,6 @@
+dataset,sample,same_data,same_cells,same_preprocessing,same_spatial_graph,same_signal_graph,same_clustering,same_seed,label_accessed_by_selector,ground_truth_changed,evaluation_cells_changed,baseline_verified,run_reproducible,propagation_sparse,all_required_run_artifacts
+DLPFC,151673,True,True,True,True,True,True,True,False,False,False,True,True,True,True
+DLPFC,151674,True,True,True,True,True,True,True,False,False,False,True,True,True,True
+DLPFC,151675,True,True,True,True,True,True,True,False,False,False,True,True,True,True
+DLPFC,151676,True,True,True,True,True,True,True,False,False,False,True,True,True,True
+osmFISH,osmFISH,True,True,True,True,True,True,True,False,False,False,True,True,True,True

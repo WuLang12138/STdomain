@@ -1,0 +1,51 @@
+experiment: FIXED_APPNP
+dataset: DLPFC
+sample: "151507"
+platform: 10x_Visium
+source_track: repo_default
+seed: 42
+encoder_only: true
+propagation:
+  K_spatial: 10
+  alpha_spatial: 0.10
+  K_signal: 10
+  alpha_signal: 0.10
+  propagation_dropout: 0.0
+model_frozen_from_source:
+  hidden1: 128
+  hidden2: 64
+  dropout: 0.1
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  epochs: 500
+  zinb_weight: 1.0
+  structure_weight: 0.1
+  target: scaled_expression
+  reset_seed_each_epoch: true
+training_selection:
+  criterion: loss
+  labels_available_to_training: false
+  note: The historical repo-default baseline selected epochs by ARI; innovation training forbids that leakage and therefore uses loss-only selection.
+clustering_frozen_from_locked_target:
+  method: kmeans
+  n_clusters: 7
+  seed: 2020
+  refinement_neighbors: 20
+  primary_is_refined: true
+preprocessing_frozen_from_source:
+  n_top_genes: 3000
+  min_cells: 3
+  normalization_target: 10000
+  log1p: false
+  scale_zero_center: false
+  scale_max_value: 10
+pathway_frozen_from_source:
+  method: ssgsea
+  min_size: 10
+  max_size: 500
+graphs_frozen_from_source:
+  spatial_radius: 300
+  signal_k: 15
+  signal_metric: cosine
+  symmetry: maximum
+  self_loop_before_normalization: true

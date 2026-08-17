@@ -1,0 +1,11 @@
+{
+  "track": "repo_default",
+  "n_slices": 12,
+  "mean_ARI": 0.6127389442108497,
+  "median_ARI": 0.5803861525734969,
+  "sd_ARI": 0.08344893250834544,
+  "min_ARI": 0.5144158528177095,
+  "max_ARI": 0.7778611395097538,
+  "paper_reference_mean_sd": "0.627 ± 0.089",
+  "ARI_guided": true
+}

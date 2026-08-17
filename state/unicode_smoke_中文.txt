@@ -1,0 +1,2 @@
+Unicode path smoke test: STdomain / 吴浪 / 中文
+Created for Phase 0 path validation.

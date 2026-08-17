@@ -1,0 +1,28 @@
+change_id	path	change_type	reason	track_effect	vendor_modified
+CHG-001	scripts/check_environment.py	new_reproduction_infrastructure	audit isolated imports, CUDA, Unicode paths, clustering, graph and R availability	all	false
+CHG-002	scripts/gsva_smoke.R	new_reproduction_infrastructure	validate the paper-specified GSVA Poisson kernel on a deterministic matrix	paper_description;paper_target	false
+CHG-003	scripts/audit_local_data.py	new_reproduction_infrastructure	validate local inputs and generate checksums/manifests without mutating originals	all	false
+CHG-004	scripts/extract_pdf_text.py	new_reproduction_infrastructure	extract page-anchored paper text for auditable comparison	all	false
+CHG-005	scripts/snapshot_environment.py	new_reproduction_infrastructure	freeze active Conda/Python/machine state	all	false
+CHG-006	vendor/SIDMGF	no_source_change	author files retained byte-for-byte at fixed commit	all	false
+CHG-007	src/sidmgf_repro/runtime.py	new_reproduction_infrastructure	set deterministic seeds and patch Windows threadpoolctl DLL inspection without changing numerical kernels	all	false
+CHG-008	src/sidmgf_repro/data.py	new_reproduction_implementation	Unicode-safe Visium loading; separated preprocessing; Python ssGSEA and R/GSVA Poisson bridges; spatial and signal graph construction	all	false
+CHG-009	src/sidmgf_repro/modeling.py	compatibility_and_reproduction_implementation	device-safe ZINB/structure losses, auditable selection, resource sampling, resume, and atomic checkpoints	all	false
+CHG-010	src/sidmgf_repro/evaluation.py	new_reproduction_implementation	cluster, refine, ARI/NMI/F1/SC/DB, spatial isolation, figures, marker and reconstruction diagnostics	all	false
+CHG-011	src/sidmgf_repro/experiment.py	new_reproduction_orchestration	three strictly separated 151507 tracks, complete parameter history, failure retention, and artifact generation	all	false
+CHG-012	scripts/07_compute_gsva.R	paper_description_implementation	reproduce historical GSVA Poisson workflow through a named-axis HDF5 bridge	paper_description;paper_target	false
+CHG-013	configs/repo_default.yaml	new_track_config	lock fixed-commit tutorial behavior including ARI-guided epoch selection	repo_default	false
+CHG-014	configs/paper_description.yaml	new_track_config	lock paper-described log1p, R/GSVA Poisson, count target, loss-only selection and Leiden	paper_description	false
+CHG-015	configs/paper_target.yaml	new_track_config	predeclare bounded embedding/clustering/refinement search and disclose ARI ranking	paper_target	false
+CHG-016	scripts/17_run_seed_stability.py	new_reproduction_audit	full 500-epoch reruns for multiple seeds with every result retained	repo_default;paper_description	false
+CHG-017	scripts/19_quality_control.py	new_reproduction_audit	independently reload predictions and recompute metrics, arrays, hashes, figures, leakage and deliverables	all	false
+CHG-018	scripts/20_generate_report.py	new_reproduction_reporting	generate comparison figures, reports, state and machine-readable result	all	false
+CHG-019	src/sidmgf_repro/diagnostics.py	new_reproduction_diagnostics	run auditable baselines, ablations and one-factor sensitivity experiments	standard	false
+CHG-020	scripts/21_run_all_dlpfc.py	new_reproduction_orchestration	run the fixed repository implementation on all twelve DLPFC slices	standard	false
+CHG-021	scripts/22_run_standard_datasets.py	new_reproduction_orchestration	run three separated tracks on breast cancer, STARmap and osmFISH	standard	false
+CHG-022	scripts/23_suspicious_high_ari_audit.py	new_reproduction_audit	decompose the osmFISH unexpectedly high repository ARI and disclose label-guided selection	standard	false
+CHG-023	scripts/24_run_unlabeled.py	new_reproduction_orchestration	run label-free posterior-brain/DCIS tracks and a resource-aware full Stereo-seq proxy	unlabeled	false
+CHG-024	scripts/25_repair_provenance.py	new_reproduction_audit	repair CSV structure/runtime records and materialize pathway/gene mapping provenance	all	false
+CHG-025	scripts/00_preflight.py; scripts/01_audit_environment.py; scripts/02_audit_repository.py; scripts/03_audit_data.py; scripts/04_download_missing_data.py; scripts/05_validate_data.py; scripts/06_preprocess.py; scripts/07_compute_gsva.py; scripts/08_build_graphs.py; scripts/10_cluster.py; scripts/11_evaluate.py; scripts/18_generate_figures.py	required_entrypoints	provide executable numbered workflow entry points required by the task specification	all	false
+CHG-026	reproduce.ps1	unified_runner	support resumable minimal, standard and full reproduction levels	all	false
+CHG-027	scripts/26_stereo_marker_validation.py	new_reproduction_audit	validate all seven paper-listed Stereo-seq markers on the full raw matrix with Moran's I and cluster enrichment	unlabeled	false

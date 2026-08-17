@@ -1,0 +1,32 @@
+{
+  "candidate_environment": "sidmgf",
+  "candidate_status": "INCOMPATIBLE",
+  "selected_environment": "sidmgf_repro",
+  "environment_manager": "conda",
+  "environment_prefix": "D:\\Anaconda\\envs\\sidmgf_repro",
+  "python_executable": "D:\\Anaconda\\envs\\sidmgf_repro\\python.exe",
+  "python_version": "3.10.20",
+  "torch_version": "2.11.0+cu128",
+  "cuda_available": true,
+  "torch_cuda_version": "12.8",
+  "gpu_name": "NVIDIA GeForce RTX 5070",
+  "selection_reason": "The original sidmgf environment lacked Squidpy and GSVA and required project-local TEMP plus thread-library isolation. A clone was created so the original environment remained unchanged; Squidpy and Bioconductor GSVA were installed and functionally validated in the clone.",
+  "environment_modified": true,
+  "new_environment_created": true,
+  "original_environment_modified": false,
+  "required_runtime_environment": {
+    "TEMP": "C:\\Users\\吴浪\\Desktop\\STdomain\\tmp",
+    "TMP": "C:\\Users\\吴浪\\Desktop\\STdomain\\tmp",
+    "NUMBA_CACHE_DIR": "C:\\Users\\吴浪\\Desktop\\STdomain\\tmp\\numba_repro",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "KMP_DUPLICATE_LIB_OK": "TRUE",
+    "LOKY_MAX_CPU_COUNT": "10"
+  },
+  "known_constraints": [
+    "Squidpy is validated in a separate process from sklearn KMeans because Scanpy/Squidpy native thread libraries can trigger threadpoolctl errors when mixed with KMeans on this Windows host.",
+    "PyTorch Geometric is not installed because the fixed author implementation uses its own dense/sparse GraphConvolution and does not import PyG.",
+    "xarray-dataclass 3.0.0 declares NumPy >=2, while the validated core stack pins NumPy 1.26.4; Squidpy import was functionally validated despite this metadata-only conflict."
+  ]
+}

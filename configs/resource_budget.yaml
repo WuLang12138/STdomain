@@ -1,0 +1,19 @@
+project_root: "C:\\Users\\吴浪\\Desktop\\STdomain"
+platform: windows
+logical_cpus: 12
+max_cpu_workers: 10
+ram_reserve_fraction: 0.15
+disk_reserve_fraction: 0.10
+gpu:
+  name: "NVIDIA GeForce RTX 5070"
+  memory_mib: 12227
+  max_concurrent_training_jobs: 1
+disk_before_reproduction:
+  C_free_bytes: 30571905024
+  D_free_bytes: 74177781760
+execution:
+  minimal_first: true
+  parameter_search_max_trials: 24
+  final_seed_count: 5
+  checkpoint_each_track: true
+

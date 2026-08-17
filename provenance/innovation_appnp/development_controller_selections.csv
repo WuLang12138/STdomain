@@ -1,0 +1,11 @@
+dataset,sample,K_spatial,alpha_spatial,K_signal,alpha_signal,rule,matched_development_dataset,matched_development_sample,distance,held_out
+DLPFC,151507,16,0.05,16,0.05,nearest_standardized_label_free_quality_profile,DLPFC,151507,4.9497863204560074e-14,False
+DLPFC,151508,12,0.05,12,0.05,nearest_standardized_label_free_quality_profile,DLPFC,151508,1.351688432392374e-13,False
+DLPFC,151509,12,0.2,12,0.2,nearest_standardized_label_free_quality_profile,DLPFC,151509,1.3904221122542595e-13,False
+DLPFC,151510,12,0.1,12,0.1,nearest_standardized_label_free_quality_profile,DLPFC,151510,5.4723147634104824e-14,False
+DLPFC,151669,4,0.1,4,0.1,nearest_standardized_label_free_quality_profile,DLPFC,151669,4.66095684148317e-14,False
+DLPFC,151670,12,0.1,12,0.1,nearest_standardized_label_free_quality_profile,DLPFC,151670,7.015503268905458e-14,False
+DLPFC,151671,8,0.2,8,0.2,nearest_standardized_label_free_quality_profile,DLPFC,151671,4.924989531465425e-14,False
+DLPFC,151672,8,0.05,8,0.05,nearest_standardized_label_free_quality_profile,DLPFC,151672,1.6293680529867352e-13,False
+human_breast_cancer,human_breast_cancer,16,0.1,16,0.1,nearest_standardized_label_free_quality_profile,human_breast_cancer,human_breast_cancer,3.4838958385547536e-14,False
+STARmap,STARmap,8,0.2,8,0.2,nearest_standardized_label_free_quality_profile,STARmap,STARmap,1.071065474140132e-13,False

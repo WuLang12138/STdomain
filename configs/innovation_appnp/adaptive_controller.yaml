@@ -1,0 +1,16 @@
+status: fitted_and_frozen_before_primary_heldout
+input_policy: label_free_dataset_quality_profile_only
+forbidden_inputs: [labels, annotation, ground_truth, ARI, NMI, F1]
+graph_specific_outputs: [K_spatial, alpha_spatial, K_signal, alpha_signal]
+selection_rule: robust_median_MAD_scaled_1_nearest_neighbor
+development_records: 10
+feature_count: 14
+platform_name_used_as_feature: false
+default_fallback_parameters:
+  K_spatial: 8
+  alpha_spatial: 0.05
+  K_signal: 8
+  alpha_signal: 0.05
+freeze_before_held_out_evaluation: true
+frozen_controller: models/innovation_appnp/adaptive_controller.json
+frozen_controller_sha256: 69c10f42a3da9fd77954f599320457258a756357fd1e6aa8517b294d1e3b5db6

@@ -1,0 +1,73 @@
+{
+  "updated_utc": "2026-08-12T07:29:00.215622+00:00",
+  "steps": [
+    {
+      "id": "instructions_read",
+      "status": "completed"
+    },
+    {
+      "id": "preflight",
+      "status": "completed"
+    },
+    {
+      "id": "environment_audit",
+      "status": "completed"
+    },
+    {
+      "id": "data_audit",
+      "status": "completed"
+    },
+    {
+      "id": "paper_repository_audit",
+      "status": "completed"
+    },
+    {
+      "id": "repo_default_151507",
+      "status": "completed"
+    },
+    {
+      "id": "paper_description_151507",
+      "status": "completed"
+    },
+    {
+      "id": "paper_target_151507",
+      "status": "completed"
+    },
+    {
+      "id": "all_dlpfc_slices",
+      "status": "completed"
+    },
+    {
+      "id": "standard_labeled_datasets",
+      "status": "completed"
+    },
+    {
+      "id": "baselines",
+      "status": "completed"
+    },
+    {
+      "id": "ablations",
+      "status": "completed"
+    },
+    {
+      "id": "sensitivity",
+      "status": "completed"
+    },
+    {
+      "id": "seed_stability",
+      "status": "completed"
+    },
+    {
+      "id": "unlabeled_reproduction",
+      "status": "completed"
+    },
+    {
+      "id": "quality_control",
+      "status": "completed"
+    },
+    {
+      "id": "final_reporting",
+      "status": "completed"
+    }
+  ]
+}

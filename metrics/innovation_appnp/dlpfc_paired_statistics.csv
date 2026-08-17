@@ -1,0 +1,2 @@
+evidence_unit,n_slices,mean_DeltaARI,median_DeltaARI,sd_DeltaARI,bootstrap_seed,bootstrap_iterations,bootstrap_95CI_low,bootstrap_95CI_high,paired_test,wilcoxon_statistic,wilcoxon_pvalue,effect_size,effect_size_value,positive_slice_count,negative_slice_count
+DLPFC_slice_grouped_by_donor_not_technical_seed,12,-0.15688808355000095,-0.14332202751551737,0.11031143714320757,20260813,10000,-0.22111056924533637,-0.10379906203188577,Wilcoxon signed-rank two-sided,0.0,0.00048828125,paired_Cohen_dz,-1.422228624819084,0,12

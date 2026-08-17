@@ -1,0 +1,9 @@
+method,installed,run_status,reason
+SpaGCN,False,not_run,not present in the locked sidmgf_repro environment
+stLearn,False,not_run,not present in the locked sidmgf_repro environment
+GraphST,False,not_run,not present in the locked sidmgf_repro environment
+SEDR,False,not_run,not present in the locked sidmgf_repro environment
+Spatial-MGCN,False,not_run,not present in the locked sidmgf_repro environment
+MuCST,False,not_run,not present in the locked sidmgf_repro environment
+MAEST,False,not_run,not present in the locked sidmgf_repro environment
+DisConST,False,not_run,not present in the locked sidmgf_repro environment

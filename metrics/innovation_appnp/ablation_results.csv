@@ -1,0 +1,10 @@
+ablation,description,heldout_macro_ARI,heldout_macro_gain_vs_locked,n_exact_completed_results,label_guided,primary,notes
+A0,Original locked SiDMGF GCN,0.6054186590904724,0.0,5,False,False,
+A1,Global fixed APPNP,0.4908796257617145,-0.1145390333287579,5,False,False,
+A2,Adaptive K only; alpha fixed 0.05,0.4935211797518752,-0.1118974793385972,5,False,False,Five pre-registered exact held-out seed-42 runs; no result selection.
+A3,Adaptive alpha only; K fixed 8,0.4790441958605731,-0.1263744632298993,5,False,False,Five pre-registered exact held-out seed-42 runs; no result selection.
+A4,Adaptive shared K+alpha,0.4902574152611218,-0.1151612438293506,5,False,False,
+A5,Separate spatial/signal K,0.4747194417460966,-0.1306992173443757,5,False,False,Five pre-registered exact held-out seed-42 runs; no result selection.
+A6,Separate spatial/signal K+alpha diagnostic,0.4867982299776887,-0.1186204291127837,5,False,False,Five pre-registered exact held-out seed-42 runs; no result selection.
+A7,Label-guided oracle diagnostic upper bound,0.5111956498534552,-0.09422300923701728,5,True,False,Label-guided maximum over all retained same-budget formal APPNP candidates.
+A8,Final frozen label-free controller,0.4902574152611218,-0.1151612438293506,5,False,True,

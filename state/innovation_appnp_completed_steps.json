@@ -1,0 +1,94 @@
+{
+  "updated_utc": "2026-08-13T09:03:47.048512+00:00",
+  "phase": "Adaptive APPNP-SiDMGF innovation",
+  "steps": [
+    {
+      "id": "instructions_and_existing_artifacts_read",
+      "status": "completed"
+    },
+    {
+      "id": "baseline_lock",
+      "status": "completed"
+    },
+    {
+      "id": "innovation_branch",
+      "status": "completed"
+    },
+    {
+      "id": "environment_reuse",
+      "status": "completed"
+    },
+    {
+      "id": "sparse_appnp_encoder",
+      "status": "completed"
+    },
+    {
+      "id": "unit_and_label_isolation_tests",
+      "status": "completed"
+    },
+    {
+      "id": "fixed_appnp",
+      "status": "completed"
+    },
+    {
+      "id": "oracle_appnp",
+      "status": "completed"
+    },
+    {
+      "id": "dataset_quality_profiles",
+      "status": "completed"
+    },
+    {
+      "id": "frozen_controller",
+      "status": "completed"
+    },
+    {
+      "id": "grouped_heldout",
+      "status": "completed"
+    },
+    {
+      "id": "cross_platform_rotations",
+      "status": "completed"
+    },
+    {
+      "id": "five_seed_evaluation",
+      "status": "completed"
+    },
+    {
+      "id": "A0_A8_ablations",
+      "status": "completed"
+    },
+    {
+      "id": "feature_ablations",
+      "status": "completed"
+    },
+    {
+      "id": "propagation_diagnostics",
+      "status": "completed"
+    },
+    {
+      "id": "stereo_sparse_compatibility",
+      "status": "completed"
+    },
+    {
+      "id": "statistics",
+      "status": "completed"
+    },
+    {
+      "id": "literature_novelty_audit",
+      "status": "completed"
+    },
+    {
+      "id": "publication_figures",
+      "status": "completed"
+    },
+    {
+      "id": "quality_control",
+      "status": "completed"
+    },
+    {
+      "id": "final_report",
+      "status": "completed"
+    }
+  ]
+}

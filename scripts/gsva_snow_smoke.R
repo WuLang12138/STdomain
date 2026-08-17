@@ -1,0 +1,13 @@
+suppressPackageStartupMessages({
+  library(GSVA)
+  library(BiocParallel)
+})
+set.seed(2020)
+expr <- matrix(rpois(40 * 24, lambda = 3), nrow = 40)
+rownames(expr) <- paste0("g", seq_len(nrow(expr)))
+colnames(expr) <- paste0("s", seq_len(ncol(expr)))
+sets <- list(a = paste0("g", 1:15), b = paste0("g", 16:30), c = paste0("g", 26:40))
+param <- gsvaParam(expr, sets, kcdf = "Poisson", minSize = 5, maxSize = 40)
+scores <- gsva(param, BPPARAM = SnowParam(workers = 2, type = "SOCK", progressbar = FALSE))
+stopifnot(identical(dim(scores), c(3L, 24L)), all(is.finite(scores)))
+cat("SNOW_GSVA=PASS dim=", paste(dim(scores), collapse = "x"), "\n", sep = "")

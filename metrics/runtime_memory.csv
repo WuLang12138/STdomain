@@ -1,0 +1,12 @@
+track,run_id,seed,runtime_seconds,peak_RAM_bytes,peak_VRAM_bytes,device
+repo_default,repo_default_151507_seed0_stability,0,173.31816350000008,2474778624,2513325568,cuda
+repo_default,repo_default_151507_seed7_stability,7,151.8424984000012,2435248128,2513325568,cuda
+repo_default,repo_default_151507_seed42,42,48.27654889994301,2593783808,2513325568,cuda
+repo_default,repo_default_151507_seed2020_stability,2020,172.9390919999987,2478436352,2511505408,cuda
+repo_default,repo_default_151507_seed2026_stability,2026,154.29900859999907,2444750848,2511505408,cuda
+paper_description,paper_description_151507_seed0_stability,0,134.6281512000005,2548563968,2512892416,cuda
+paper_description,paper_description_151507_seed7_stability,7,167.76058980000016,2516418560,2512892416,cuda
+paper_description,paper_description_151507_seed42,42,186.85106090000045,2421620736,2513760256,cuda
+paper_description,paper_description_151507_seed2020_stability,2020,181.27268980000008,2442141696,2513760256,cuda
+paper_description,paper_description_151507_seed2026_stability,2026,143.93188660000305,2584236032,2512892416,cuda
+paper_target,paper_target_151507_bounded_search,42,345.31644080000115,not independently sampled (post hoc CPU search),0,cpu

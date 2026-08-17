@@ -1,0 +1,19 @@
+dataset	species	input_gene_count	pathway_universe_gene_count	overlap_gene_count	unmapped_input_gene_count	overlap_fraction	min_size	usable_pathway_count	mapping_method
+DLPFC_151507	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151508	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151509	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151510	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151669	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151670	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151671	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151672	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151673	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151674	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151675	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+DLPFC_151676	human	33514	8621	8039	25475	0.2398699051142806	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+human_breast_cancer	human	36591	8621	8044	28547	0.21983547866961822	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+human_DCIS	human	17941	8621	7417	10524	0.4134106237110529	10	339	exact case-sensitive gene symbol intersection; no ID conversion
+STARmap	mouse	1020	9392	442	578	0.43333333333333335	10	75	exact case-sensitive gene symbol intersection; no ID conversion
+osmFISH	mouse	33	9392	22	11	0.6666666666666666	2	23	exact case-sensitive gene symbol intersection; no ID conversion
+mouse_posterior_brain	mouse	32245	9392	7727	24518	0.23963405179097536	10	340	exact case-sensitive gene symbol intersection; no ID conversion
+Stereo_seq	mouse	27106	9392	7490	19616	0.2763225854054453	10	340	exact case-sensitive gene symbol intersection; no ID conversion

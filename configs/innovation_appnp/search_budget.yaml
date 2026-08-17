@@ -1,0 +1,19 @@
+hardware_basis:
+  gpu: NVIDIA GeForce RTX 5070
+  vram_gb: 12
+  environment: sidmgf_repro
+max_trials_per_dataset: 52
+max_parallel_trials: 1
+max_GPU_hours: 24
+max_CPU_hours: 48
+early_pruning:
+  enabled: true
+  criterion: non_finite_loss_or_three_consecutive_loss_explosions
+  labels_used: false
+coarse_grid:
+  K: [2, 4, 6, 8, 10, 12, 16, 20]
+  alpha: [0.05, 0.10, 0.15, 0.20, 0.30]
+refinement_grid:
+  local_K_radius: 2
+  local_alpha_radius: 0.05
+  maximum_additional_trials: 12

@@ -1,0 +1,10 @@
+coarse:
+  K: [2, 4, 6, 8, 10, 12, 16, 20]
+  alpha: [0.05, 0.10, 0.15, 0.20, 0.30]
+  propagation_dropout: [0.0]
+fine:
+  K_offsets: [-2, 2]
+  alpha_offsets: [-0.05, 0.05]
+graph_specific_second_stage: true
+oracle_label_guided: true
+oracle_is_diagnostic_upper_bound: true

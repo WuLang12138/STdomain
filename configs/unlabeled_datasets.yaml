@@ -1,0 +1,42 @@
+seed: 42
+epochs: 500
+hidden1: 128
+hidden2: 64
+dropout: 0.1
+learning_rate: 0.001
+weight_decay: 0.0005
+zinb_weight: 1.0
+structure_weight: 0.1
+signal_k: 15
+gsva_threads: 1
+fixed_leiden_resolution: 1.0
+target_resolutions: [0.4, 0.6, 0.8, 1.0, 1.2]
+datasets:
+  - name: mouse_posterior_brain
+    kind: visium_raw
+    source: mouse_posterior_brain
+    species: mouse
+    expected_spots: 3289
+    spatial_radius: 300
+    pathway_min_size: 10
+  - name: human_DCIS
+    kind: visium_raw
+    source: human_DCIS
+    species: human
+    expected_spots: 2518
+    spatial_radius: 300
+    pathway_min_size: 10
+  - name: Stereo_seq
+    kind: h5ad
+    source: Stereo_seq/mouse_olfactory_bulb_raw_19109.h5ad
+    species: mouse
+    expected_spots: 19109
+    adaptive_spatial_neighbors: 18
+    pathway_min_size: 10
+    scalable_only: true
+notes: >-
+  These datasets have no reliable cell-level labels. Labels are never constructed,
+  and ARI/NMI/F1 are not computed. The two Visium datasets run loss-selected
+  repository-adapted and paper-description SiDMGF tracks. Stereo-seq is evaluated
+  with a full-data scalable PCA/Leiden proxy because the author's dense N-by-N
+  structure decoder exceeds the conservative 12-GB GPU budget at N=19,109.

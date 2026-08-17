@@ -1,0 +1,21 @@
+frozen_before_controller_development: true
+frozen_utc: "2026-08-13T00:00:00+08:00"
+dlpfc_grouping_basis: LIBD donor blocks recovered from consecutive sample groups
+dlpfc_grouped_folds:
+  donor_1: ["151507", "151508", "151509", "151510"]
+  donor_2: ["151669", "151670", "151671", "151672"]
+  donor_3: ["151673", "151674", "151675", "151676"]
+primary_development:
+  dlpfc_donors: [donor_1, donor_2]
+  cross_platform_datasets: [human_breast_cancer, STARmap]
+primary_held_out:
+  dlpfc_donors: [donor_3]
+  cross_platform_datasets: [osmFISH]
+cross_platform_rotation:
+  - train: [10x_Visium, STARmap]
+    test: [osmFISH]
+  - train: [10x_Visium, osmFISH]
+    test: [STARmap]
+  - train: [STARmap, osmFISH]
+    test: [10x_Visium]
+labels_loaded_after_parameter_selection_on_held_out: true

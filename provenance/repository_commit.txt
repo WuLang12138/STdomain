@@ -1,0 +1,10 @@
+repository_url=https://github.com/xkmaxidian/SIDMGF
+requested_default_branch=master
+fixed_commit=b418d3e9fd494120b5a5acdc06c40411b9162fb2
+fixed_commit_date=2026-04-05T10:56:19Z
+fixed_commit_message=update readme
+acquisition_method=raw.githubusercontent.com reconstruction after git clone transport failures
+local_path=C:\Users\吴浪\Desktop\STdomain\vendor\SIDMGF
+local_git_checkout=false
+local_vendor_files_modified=false
+audit_note=The fixed commit's README, license, model, process, and DLPFC tutorial files were downloaded byte-for-byte; the directory is intentionally not presented as a native git clone.

@@ -1,0 +1,35 @@
+{
+  "project": "SiDMGF reproduction",
+  "updated_utc": "2026-08-12T07:29:00.215622+00:00",
+  "active_environment": "sidmgf_repro",
+  "current_stage": "complete",
+  "overall_status": "completed_with_resource_disclosure",
+  "completed": [
+    "instructions_read",
+    "preflight",
+    "environment_audit",
+    "data_audit",
+    "paper_repository_audit",
+    "repo_default_151507",
+    "paper_description_151507",
+    "paper_target_151507",
+    "all_dlpfc_slices",
+    "standard_labeled_datasets",
+    "baselines",
+    "ablations",
+    "sensitivity",
+    "seed_stability",
+    "unlabeled_reproduction",
+    "quality_control",
+    "final_reporting"
+  ],
+  "recoverable_failures": [
+    "git clone transport failure; fixed-commit reconstruction used",
+    "R/GSVA bridge and R_TempDir failures resolved with retained logs",
+    "interrupted zero-byte checkpoint retained and atomic checkpointing implemented"
+  ],
+  "resource_limitations": [
+    "Stereo-seq full SiDMGF dense decoder exceeds conservative 12-GB GPU budget; full-data scalable proxy reported"
+  ],
+  "blocked": []
+}

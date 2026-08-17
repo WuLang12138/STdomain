@@ -1,0 +1,2 @@
+dataset,n_cells,embedding_dimensions,graph_edges_undirected_storage,K,alpha,device,runtime_seconds,peak_VRAM_bytes,RAM_bytes_after,output_finite,propagation_adjacency_layout,propagation_adjacency_densified,dense_decoder_executed,interpretation
+Stereo_seq,19109,64,324204,16,0.1,cuda,0.06523680000100285,36450816,1100115968,True,torch.sparse_coo,False,False,"Full 19,109-cell sparse propagation is compatible; known dense decoder remains out of scope and was not executed."

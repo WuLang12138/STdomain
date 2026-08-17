@@ -1,0 +1,49 @@
+run_id: paper_description_151507_seed42
+track: paper_description
+dataset: DLPFC
+sample: "151507"
+seed: 42
+preprocessing:
+  n_top_genes: 3000
+  min_cells: 3
+  normalization_target: 10000
+  log1p: true
+  scale_zero_center: false
+  scale_max_value: 10
+pathway:
+  method: gsva
+  implementation: R_GSVA_2.0.7
+  kernel: Poisson
+  threads: 1
+  min_size: 10
+  max_size: 500
+graphs:
+  spatial_radius: 300
+  signal_k: 15
+  signal_metric: cosine
+  symmetry: maximum
+  self_loop_before_normalization: true
+model:
+  hidden1: 128
+  hidden2: 64
+  dropout: 0.1
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  epochs: 500
+  zinb_weight: 1.0
+  structure_weight: 0.1
+  target: raw_counts
+selection:
+  criterion: loss
+  reset_seed_each_epoch: false
+  ari_guided: false
+clustering:
+  method: leiden
+  resolution: 1.0
+  n_neighbors: 15
+  refinement_neighbors: 0
+  primary_is_refined: false
+notes: >-
+  Paper-description implementation: normalized, log-transformed, scaled
+  3000-HVG input; R GSVA Poisson activity; raw-count ZINB target; Leiden
+  clustering. Labels are not read by the training or selection functions.

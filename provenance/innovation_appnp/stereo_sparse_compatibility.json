@@ -1,0 +1,17 @@
+{
+  "dataset": "Stereo_seq",
+  "n_cells": 19109,
+  "embedding_dimensions": 64,
+  "graph_edges_undirected_storage": 324204,
+  "K": 16,
+  "alpha": 0.1,
+  "device": "cuda",
+  "runtime_seconds": 0.06523680000100285,
+  "peak_VRAM_bytes": 36450816,
+  "RAM_bytes_after": 1100115968,
+  "output_finite": true,
+  "propagation_adjacency_layout": "torch.sparse_coo",
+  "propagation_adjacency_densified": false,
+  "dense_decoder_executed": false,
+  "interpretation": "Full 19,109-cell sparse propagation is compatible; known dense decoder remains out of scope and was not executed."
+}

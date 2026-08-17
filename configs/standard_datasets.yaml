@@ -1,0 +1,52 @@
+seed: 42
+epochs: 500
+hidden1: 128
+hidden2: 64
+dropout: 0.1
+learning_rate: 0.001
+weight_decay: 0.0005
+zinb_weight: 1.0
+structure_weight: 0.1
+signal_k: 15
+gsva_threads: 1
+refinement_neighbors: 20
+paper_leiden_resolution: 1.0
+target_kmeans_seeds: [0, 42, 2020]
+target_refinement_neighbors: [0, 5, 10, 15, 20]
+datasets:
+  - name: human_breast_cancer
+    source: human_breast_cancer_section1
+    kind: visium
+    label_column: fine_annot_type
+    expected_spots: 3798
+    expected_classes: 20
+    species: human
+    spatial_radius: 300
+    pathway_min_size: 10
+    paper_ARI: 0.643
+  - name: STARmap
+    source: STARmap/STARmap_20180505_BY3_1k.h5ad
+    kind: h5ad
+    label_column: label
+    expected_spots: 1207
+    expected_classes: 7
+    species: mouse
+    adaptive_spatial_neighbors: 18
+    pathway_min_size: 10
+    paper_ARI: 0.601
+  - name: osmFISH
+    source: osmFISH/osmFISH_cortex.h5ad
+    kind: h5ad
+    label_column: Region
+    exclude_label: Excluded
+    expected_spots: 4839
+    expected_classes: 11
+    species: mouse
+    adaptive_spatial_neighbors: 18
+    pathway_min_size: 2
+    paper_ARI: 0.680
+notes: >-
+  The search space is fixed before execution. High-resolution datasets use a
+  label-free radius equal to the 90th percentile distance to the 18th spatial
+  neighbor. osmFISH requires min_size=2 because only 33 measured genes yield
+  no KEGG set with ten overlapping genes; this is disclosed data adaptation.

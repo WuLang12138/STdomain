@@ -1,0 +1,19 @@
+dataset: DLPFC
+sample: "151507"
+preprocessing: paper_description
+methods:
+  - scanpy_leiden_resolution_1
+  - pca_kmeans_7
+notes: >-
+  Predeclared local baselines using the identical 4221 evaluation spots and
+  3000-HVG log-normalized matrix. Leiden does not use labels; PCA-KMeans uses
+  the known seven-class count and is explicitly disclosed as label-count guided.
+external_dependency_audit:
+  - SpaGCN
+  - stLearn
+  - GraphST
+  - SEDR
+  - Spatial-MGCN
+  - MuCST
+  - MAEST
+  - DisConST

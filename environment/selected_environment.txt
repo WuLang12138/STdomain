@@ -1,0 +1,4 @@
+sidmgf_repro
+prefix=D:\Anaconda\envs\sidmgf_repro
+python=D:\Anaconda\envs\sidmgf_repro\python.exe
+

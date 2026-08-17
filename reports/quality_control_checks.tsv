@@ -1,0 +1,59 @@
+category	check	status	details
+data	manifest and checksums complete	PASS	manifest=135 checksums=135
+data	all audited files readable	PASS	failed=0
+data	critical original inputs unchanged	PASS	changed=none
+provenance	pathway manifest present	PASS	human and mouse GMT
+provenance	gene mapping covers analyzed datasets	PASS	rows=18 min_usable=23
+metric	151507 repo_default ARI	PASS	delta=0
+metric	151507 repo_default NMI	PASS	delta=0
+metric	151507 repo_default F1_macro_hungarian	PASS	delta=0
+array	151507 repo_default finite arrays	PASS	embedding=(4221, 64) mean=(4221, 3000)
+metric	151507 paper_description ARI	PASS	delta=5.55e-17
+metric	151507 paper_description NMI	PASS	delta=0
+metric	151507 paper_description F1_macro_hungarian	PASS	delta=0
+array	151507 paper_description finite arrays	PASS	embedding=(4221, 64) mean=(4221, 3000)
+metric	151507 paper_target ARI	PASS	delta=0
+metric	151507 paper_target NMI	PASS	delta=0
+metric	151507 paper_target F1_macro_hungarian	PASS	delta=0
+array	151507 paper_target finite arrays	PASS	embedding=(4221, 64) mean=(4221, 3000)
+scope	all 12 DLPFC slices	PASS	rows=12
+metric	DLPFC 151508 ARI	PASS	delta=0
+metric	DLPFC 151509 ARI	PASS	delta=0
+metric	DLPFC 151510 ARI	PASS	delta=0
+metric	DLPFC 151669 ARI	PASS	delta=0
+metric	DLPFC 151670 ARI	PASS	delta=0
+metric	DLPFC 151671 ARI	PASS	delta=0
+metric	DLPFC 151672 ARI	PASS	delta=0
+metric	DLPFC 151673 ARI	PASS	delta=0
+metric	DLPFC 151674 ARI	PASS	delta=0
+metric	DLPFC 151675 ARI	PASS	delta=0
+metric	DLPFC 151676 ARI	PASS	delta=0
+scope	three labeled datasets x three tracks	PASS	rows=9
+metric	human_breast_cancer repo_default ARI	PASS	delta=0
+metric	human_breast_cancer paper_description ARI	PASS	delta=0
+metric	human_breast_cancer paper_target ARI	PASS	delta=0
+metric	STARmap repo_default ARI	PASS	delta=0
+metric	STARmap paper_description ARI	PASS	delta=5.55e-17
+metric	STARmap paper_target ARI	PASS	delta=0
+metric	osmFISH repo_default ARI	PASS	delta=0
+metric	osmFISH paper_description ARI	PASS	delta=0
+metric	osmFISH paper_target ARI	PASS	delta=0
+search	parameter history rectangular	PASS	widths=[25] rows=367
+search	failures retained	PASS	failures=6
+search	bounded candidates retained	PASS	candidate rows=313
+diagnostics	ablation suite	PASS	five component ablations; full model stored in repo_default_metrics.csv
+diagnostics	sensitivity suite	PASS	default + five changes
+diagnostics	baseline audit	PASS	availability and runnable baselines recorded
+stability	five seeds per primary track	PASS	"track
+paper_description    [0, 7, 42, 2020, 2026]
+repo_default         [0, 7, 42, 2020, 2026]
+Name: seed, dtype: object"
+leakage	osmFISH suspicious-high audit	PASS	raw=0.7256 refined=0.7772
+leakage	151507 label use disclosed	PASS	repo ARI-guided; paper-description loss-only
+leakage	paper-description history has no training ARI	PASS	non-null=0
+scope	unlabeled datasets covered	PASS	rows=7 datasets=3
+leakage	no pseudo ARI for unlabeled	PASS	all external label metrics empty
+resource	Stereo full-data proxy disclosed	PASS	resource_aware_scalable_proxy
+biology	Stereo paper markers validated	PASS	present=7/7
+figure	rendered figures nonblank	PASS	figures=52 bad=0
+deliverable	mandatory output and scripts	PASS	missing=none

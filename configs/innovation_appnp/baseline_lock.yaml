@@ -1,0 +1,19 @@
+lock_name: LOCKED_GCN_BASELINE
+selection_priority: [paper_target, paper_description, repo_default]
+selection_rule: Use the QC-validated result from the final reproduction report; never maximize arbitrary historical ARI.
+baseline_git_commit: f249c57504bed9d2b0155792c9982886fee1cb41
+labeled_datasets:
+  DLPFC:
+    samples: ["151507", "151508", "151509", "151510", "151669", "151670", "151671", "151672", "151673", "151674", "151675", "151676"]
+    preferred_track_151507: paper_target
+    fallback_track_other_slices: repo_default
+  human_breast_cancer:
+    preferred_track: paper_target
+  STARmap:
+    preferred_track: paper_target
+  osmFISH:
+    preferred_track: paper_target
+reverification:
+  mode: independent_recalculation_from_frozen_predictions
+  rationale: Avoids retraining or overwriting the completed reproduction while validating every evaluation row and checksum.
+  required_smoke_subset: [DLPFC_151507, DLPFC_151508, STARmap]

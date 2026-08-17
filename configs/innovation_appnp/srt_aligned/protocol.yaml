@@ -1,0 +1,39 @@
+protocol_name: SRT_DI_ALIGNED_REVALIDATION
+created_from:
+  implementation: C:/Users/吴浪/Desktop/SRT_di/model_Propagation/SiDMGF.py
+  notebooks: C:/Users/吴浪/Desktop/SRT_di/Tutorials_Propagation
+  results: C:/Users/吴浪/Desktop/SRT_di/results_propagation
+frozen_historical_results_preserved: true
+output_namespace: srt_aligned
+encoder_only:
+  appnp_predictor: torch_nn_linear_default
+  sparse_propagation: true
+  propagation_dropout: 0.0
+  attention_decoders_loss_unchanged: true
+srt_oracle_protocol:
+  checkpoint_selection: epoch_wise_ARI
+  clustering: KMeans
+  kmeans_n_init: 20
+  kmeans_seed: training_seed
+  spatial_refinement: 0
+  reset_seed_each_epoch: false
+  labels_in_gradient: false
+  classification: LABEL_GUIDED_ORACLE
+strict_protocol:
+  checkpoint_selection: unsupervised_loss
+  clustering: frozen_locked_baseline
+  labels_loaded_after_training: true
+  classification: LABEL_FREE_CHECKPOINT
+fixed_reference:
+  K_spatial: 20
+  alpha_spatial: 0.1
+  K_signal: 20
+  alpha_signal: 0.1
+expanded_oracle_grid:
+  K: [1, 2, 3, 5, 10, 20]
+  alpha: [0.005, 0.01, 0.02, 0.03, 0.05, 0.1, 0.2]
+historical_exposure_disclosure:
+  applies: true
+  reason: SRT_di already used labels from the available DLPFC and cross-platform targets
+  implication: retrospective transfer results are not prospective held-out evidence
+

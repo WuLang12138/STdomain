@@ -1,0 +1,18 @@
+{
+  "updated_utc": "2026-08-13T09:03:47.048512+00:00",
+  "phase": "Adaptive APPNP-SiDMGF innovation",
+  "execution_failures": [],
+  "scientific_acceptance": {
+    "status": "failed_target_not_execution",
+    "heldout_macro_DeltaARI": -0.11516124382935058,
+    "target": 0.01,
+    "classification": "Level D - Hypothesis Not Supported"
+  },
+  "inherited_scope_limitations": [
+    {
+      "id": "stereo_seq_dense_decoder",
+      "status": "out_of_scope_not_blocking",
+      "sparse_encoder_compatibility": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "controller_class": "AdaptivePropagationController",
+  "frozen": true,
+  "default": {
+    "K_spatial": 8,
+    "alpha_spatial": 0.05,
+    "K_signal": 8,
+    "alpha_signal": 0.05
+  },
+  "feature_names": [
+    "gene_detection_rate",
+    "zero_fraction",
+    "counts_cv",
+    "genes_per_cell_cv",
+    "HVG_fraction",
+    "pathway_gene_coverage",
+    "degree_cv_spatial",
+    "degree_cv_signal",
+    "isolated_fraction_spatial",
+    "isolated_fraction_signal",
+    "graph_density_spatial",
+    "graph_density_signal",
+    "neighbor_distance_cv",
+    "std_edge_weight_signal"
+  ],
+  "feature_center": [
+    0.4621001523396283,
+    0.5378998476603717,
+    0.21594198953603705,
+    0.28957172847007834,
+    1.0,
+    1.0,
+    0.31600858707235463,
+    0.38681370052603503,
+    0.0002066542674106,
+    0.0,
+    0.01565366358757275,
+    0.012358972258815099,
+    0.3805734061915253,
+    0.0651059078151569
+  ],
+  "feature_scale": [
+    0.3421827186576024,
+    0.34218271865760225,
+    0.3201554972633232,
+    0.10278525177485358,
+    1.0,
+    1.0,
+    0.05988829416566384,
+    0.1655159064020182,
+    0.0003063856168629555,
+    1.0,
+    0.012631548283904531,
+    0.011741251155939669,
+    0.106094346333,
+    0.005823666416897441
+  ],
+  "development_records": [
+    {
+      "dataset": "STARmap",
+      "sample": "STARmap",
+      "standardized_features": [
+        -0.6744907594765951,
+        0.6744907594765953,
+        0.6744907594765952,
+        0.6744907594765953,
+        0.0,
+        0.0,
+        -0.6744907594765952,
+        0.6744907594765951,
+        -0.6744907594765953,
+        0.0,
+        0.6744907594765952,
+        0.6744907594765953,
+        -0.6744907594765952,
+        0.674490759476594
+      ],
+      "parameters": {
+        "K_spatial": 8,
+        "alpha_spatial": 0.2,
+        "K_signal": 8,
+        "alpha_signal": 0.2
+      },
+      "oracle_ARI_development_only": 0.620715776974956
+    },
+    {
+      "dataset": "osmFISH",
+      "sample": "osmFISH",
+      "standardized_features": [
+        0.6744907594765953,
+        -0.6744907594765951,
+        -0.6744907594765953,
+        -0.674490759476595,
+        0.0,
+        0.0,
+        0.6744907594765952,
+        -0.6744907594765954,
+        0.6744907594765953,
+        0.0,
+        -0.6744907594765952,
+        -0.6744907594765952,
+        0.6744907594765952,
+        -0.6744907594765964
+      ],
+      "parameters": {
+        "K_spatial": 4,
+        "alpha_spatial": 0.05,
+        "K_signal": 4,
+        "alpha_signal": 0.05
+      },
+      "oracle_ARI_development_only": 0.6529026223111034
+    }
+  ],
+  "status": "FROZEN_BEFORE_CROSS_PLATFORM_TARGET_LABELS",
+  "frozen_utc": "2026-08-13T08:37:46.630022+00:00",
+  "heldout_platform": "10x_Visium",
+  "training_platforms": [
+    "STARmap",
+    "osmFISH"
+  ],
+  "selection_rule": "1-nearest neighbor in robust-standardized label-free quality feature space",
+  "platform_name_used_as_feature": false,
+  "target_labels_used_at_selection": false,
+  "controller_state_sha256": "d6d00ae34c1b70e80cd64b3136f04a6bd20878374523371be8eb79869ed64f4a"
+}
